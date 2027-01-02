@@ -15,7 +15,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -37,7 +37,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -58,7 +58,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -80,7 +80,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -101,7 +101,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -122,7 +122,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -143,7 +143,7 @@
    "border": 27.8,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": 348.5,
    "hitUncertain": false
   },
@@ -164,7 +164,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -185,7 +185,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -206,7 +206,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -228,7 +228,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -250,7 +250,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -268,7 +268,7 @@
    "border": 18.2,
    "borderSource": "計算",
    "borderBasis": "設定1・1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": 229.9,
    "hitUncertain": false
   },
@@ -289,7 +289,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -307,7 +307,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -328,7 +328,7 @@
    "border": 31.2,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": 345.1,
    "hitUncertain": false
   },
@@ -349,7 +349,7 @@
    "border": 27.7,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -370,7 +370,7 @@
    "border": 29.3,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -391,7 +391,7 @@
    "border": 17.7,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -415,7 +415,7 @@
    "border": 16.5,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -436,7 +436,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -457,7 +457,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -478,7 +478,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -499,7 +499,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -520,7 +520,7 @@
    "border": 17.8,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -541,7 +541,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -562,7 +562,7 @@
    "border": 17.6,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -582,7 +582,7 @@
    "border": 17.8,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -600,10 +600,10 @@
     200
    ],
    "supportSpinsNote": "100or200回転or次回まで",
-   "border": 18.9,
+   "border": 17.9,
    "borderSource": "計算",
-   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": 17.9,
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイム込み（天井まで打つ前提）",
+   "borderWithoutYutime": 18.9,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -621,10 +621,10 @@
     200
    ],
    "supportSpinsNote": "100or200回転or次回まで",
-   "border": 18.9,
+   "border": 17.9,
    "borderSource": "計算",
-   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": 17.9,
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイム込み（天井まで打つ前提）",
+   "borderWithoutYutime": 18.9,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -645,7 +645,7 @@
    "border": 16.4,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -665,7 +665,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -686,7 +686,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -707,7 +707,7 @@
    "border": 17.4,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -728,7 +728,7 @@
    "border": 26.9,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -748,7 +748,7 @@
    "border": 31.4,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -768,7 +768,7 @@
    "border": 31.4,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -789,7 +789,7 @@
    "border": 16.4,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -810,7 +810,7 @@
    "border": 17.8,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -831,7 +831,7 @@
    "border": 17.5,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -852,7 +852,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -874,7 +874,7 @@
    "border": 18.8,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -895,7 +895,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -915,7 +915,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -936,7 +936,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -957,7 +957,7 @@
    "border": 16.1,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -976,10 +976,10 @@
     120
    ],
    "supportSpinsNote": "50or120回転（遊パチ77ver.） 30or50or120回転（ちょいパチ49ver.） 10000回転（遊タイム）",
-   "border": 22.2,
+   "border": 16.0,
    "borderSource": "計算",
-   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": 16.0,
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイム込み（天井まで打つ前提）",
+   "borderWithoutYutime": 22.2,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -999,7 +999,7 @@
    "border": 19.1,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1017,7 +1017,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1039,7 +1039,7 @@
    "border": 17.3,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1057,10 +1057,10 @@
     1
    ],
    "supportSpinsNote": "0or1回転or100回転（遊タイム）",
-   "border": 37.9,
+   "border": 31.2,
    "borderSource": "計算",
-   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": 31.2,
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイム込み（天井まで打つ前提）",
+   "borderWithoutYutime": 37.9,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1081,7 +1081,7 @@
    "border": 16.8,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1102,7 +1102,7 @@
    "border": 16.8,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1123,7 +1123,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1142,10 +1142,10 @@
     100
    ],
    "supportSpinsNote": "25or50or100回転or10000回転（遊タイム）",
-   "border": 19.4,
+   "border": 17.0,
    "borderSource": "計算",
-   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": 17.0,
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイム込み（天井まで打つ前提）",
+   "borderWithoutYutime": 19.4,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1166,7 +1166,7 @@
    "border": 17.5,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1187,7 +1187,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1205,7 +1205,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1227,7 +1227,7 @@
    "border": 17.4,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1248,7 +1248,7 @@
    "border": 17.2,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": 348.6,
    "hitUncertain": false
   },
@@ -1269,7 +1269,7 @@
    "border": 17.1,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": 349.9,
    "hitUncertain": false
   },
@@ -1290,7 +1290,7 @@
    "border": 27.2,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": 253.9,
    "hitUncertain": false
   },
@@ -1311,7 +1311,7 @@
    "border": 17.4,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1332,7 +1332,7 @@
    "border": 17.1,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1354,7 +1354,7 @@
    "border": 17.4,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1372,7 +1372,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -1393,7 +1393,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1413,7 +1413,7 @@
    "border": 16.4,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1433,7 +1433,7 @@
    "border": 16.4,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1455,7 +1455,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1476,7 +1476,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1497,7 +1497,7 @@
    "border": 17.7,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1518,7 +1518,7 @@
    "border": 30.8,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": 350.0,
    "hitUncertain": false
   },
@@ -1535,10 +1535,10 @@
     75
    ],
    "supportSpinsNote": "75回転or5000回転（遊タイム）",
-   "border": 19.6,
+   "border": 17.0,
    "borderSource": "計算",
-   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": 17.0,
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイム込み（天井まで打つ前提）",
+   "borderWithoutYutime": 19.6,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1560,7 +1560,7 @@
    "border": 16.7,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1582,7 +1582,7 @@
    "border": 16.9,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1604,7 +1604,7 @@
    "border": 18.5,
    "borderSource": "計算",
    "borderBasis": "辛めの目安（出玉の一部が非公表）・1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1626,7 +1626,7 @@
    "border": 30.7,
    "borderSource": "計算",
    "borderBasis": "設定1・1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1646,7 +1646,7 @@
    "border": 17.7,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1668,7 +1668,7 @@
    "border": 36.6,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1690,7 +1690,7 @@
    "border": 16.8,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1711,7 +1711,7 @@
    "border": 19.7,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1733,7 +1733,7 @@
    "border": 29.6,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1754,7 +1754,7 @@
    "border": 17.0,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": 348.0,
    "hitUncertain": false
   },
@@ -1775,7 +1775,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1796,7 +1796,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1817,7 +1817,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1839,7 +1839,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1860,7 +1860,7 @@
    "border": 17.6,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1882,7 +1882,7 @@
    "border": 17.9,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1903,7 +1903,7 @@
    "border": 18.3,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1925,7 +1925,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1946,7 +1946,7 @@
    "border": 17.3,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": 348.0,
    "hitUncertain": false
   },
@@ -1968,7 +1968,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -1989,7 +1989,7 @@
    "border": 29.9,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2012,7 +2012,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2029,10 +2029,10 @@
     30
    ],
    "supportSpinsNote": "30or9999回転or次回までor9999回転（遊タイム）",
-   "border": 19.9,
+   "border": 18.9,
    "borderSource": "計算",
-   "borderBasis": "設定1・1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": 18.9,
+   "borderBasis": "設定1・1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイム込み（天井まで打つ前提）",
+   "borderWithoutYutime": 19.9,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2052,7 +2052,7 @@
    "border": 17.5,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2074,7 +2074,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2095,7 +2095,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2116,7 +2116,7 @@
    "border": 17.3,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2137,7 +2137,7 @@
    "border": 19.2,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2159,7 +2159,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2181,7 +2181,7 @@
    "border": 32.2,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2201,7 +2201,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2219,7 +2219,7 @@
    "border": 19.9,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2241,7 +2241,7 @@
    "border": 18.5,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2262,7 +2262,7 @@
    "border": 17.0,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2283,7 +2283,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2304,7 +2304,7 @@
    "border": 16.8,
    "borderSource": "計算",
    "borderBasis": "辛めの目安（出玉の一部が非公表）・1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2322,7 +2322,7 @@
    "border": 31.2,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2344,7 +2344,7 @@
    "border": 15.7,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2366,7 +2366,7 @@
    "border": 20.3,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2386,7 +2386,7 @@
    "border": 18.0,
    "borderSource": "計算",
    "borderBasis": "辛めの目安（出玉の一部が非公表）・1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2408,7 +2408,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -2428,7 +2428,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -2450,7 +2450,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -2471,7 +2471,7 @@
    "border": 17.1,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": 348.4,
    "hitUncertain": false
   },
@@ -2492,7 +2492,7 @@
    "border": 15.6,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2514,7 +2514,7 @@
    "border": 17.9,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2535,7 +2535,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2557,7 +2557,7 @@
    "border": 17.0,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2578,7 +2578,7 @@
    "border": 19.1,
    "borderSource": "計算",
    "borderBasis": "辛めの目安（出玉の一部が非公表）・1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2595,10 +2595,10 @@
     50
    ],
    "supportSpinsNote": "50回転or10000回転（遊タイム）",
-   "border": 19.4,
+   "border": 16.9,
    "borderSource": "計算",
-   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": 16.9,
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイム込み（天井まで打つ前提）",
+   "borderWithoutYutime": 19.4,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2619,7 +2619,7 @@
    "border": 16.6,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2641,7 +2641,7 @@
    "border": 29.7,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2662,7 +2662,7 @@
    "border": 26.7,
    "borderSource": "計算",
    "borderBasis": "出玉は公表範囲の中央値・1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": 179.5,
    "hitUncertain": false
   },
@@ -2683,7 +2683,7 @@
    "border": 17.1,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2705,7 +2705,7 @@
    "border": 15.7,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2726,7 +2726,7 @@
    "border": 31.0,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2749,7 +2749,7 @@
    "border": 16.7,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2770,7 +2770,7 @@
    "border": 16.1,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2790,7 +2790,7 @@
    "border": 30.7,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2810,7 +2810,7 @@
    "border": 29.9,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2832,7 +2832,7 @@
    "border": 17.1,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2854,7 +2854,7 @@
    "border": 30.5,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2875,7 +2875,7 @@
    "border": 17.7,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2903,7 +2903,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -2924,7 +2924,7 @@
    "border": 16.8,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2945,7 +2945,7 @@
    "border": 16.8,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2966,7 +2966,7 @@
    "border": 17.8,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -2987,7 +2987,7 @@
    "border": 17.6,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": 349.7,
    "hitUncertain": false
   },
@@ -3008,7 +3008,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -3026,7 +3026,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -3047,7 +3047,7 @@
    "border": 18.0,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3067,7 +3067,7 @@
    "border": 17.0,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3088,7 +3088,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3109,7 +3109,7 @@
    "border": 29.8,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3131,7 +3131,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3152,7 +3152,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3173,7 +3173,7 @@
    "border": 18.6,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": 199.8,
    "hitUncertain": false
   },
@@ -3194,7 +3194,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3215,7 +3215,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3236,7 +3236,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3257,7 +3257,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3278,7 +3278,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3299,7 +3299,7 @@
    "border": 17.0,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": 348.6,
    "hitUncertain": false
   },
@@ -3320,7 +3320,7 @@
    "border": 18.5,
    "borderSource": "計算",
    "borderBasis": "辛めの目安（出玉の一部が非公表）・1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3341,7 +3341,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3362,7 +3362,7 @@
    "border": 17.4,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": 349.1,
    "hitUncertain": false
   },
@@ -3382,7 +3382,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3404,7 +3404,7 @@
    "border": 29.1,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3425,7 +3425,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3446,7 +3446,7 @@
    "border": 17.4,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": 201.0,
    "hitUncertain": false
   },
@@ -3468,7 +3468,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3486,7 +3486,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3506,7 +3506,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3524,7 +3524,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3545,7 +3545,7 @@
    "border": 16.8,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": 350.0,
    "hitUncertain": false
   },
@@ -3563,7 +3563,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3581,7 +3581,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3601,7 +3601,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3623,7 +3623,7 @@
    "border": 14.5,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3643,7 +3643,7 @@
    "border": 17.1,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3661,7 +3661,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3682,7 +3682,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3703,7 +3703,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3726,7 +3726,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3747,7 +3747,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3769,7 +3769,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3790,7 +3790,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3811,7 +3811,7 @@
    "border": 16.8,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3832,7 +3832,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3854,7 +3854,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3876,7 +3876,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3898,7 +3898,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -3920,7 +3920,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3942,7 +3942,7 @@
    "border": 15.6,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3963,7 +3963,7 @@
    "border": 18.1,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -3985,7 +3985,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4007,7 +4007,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4029,7 +4029,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4050,7 +4050,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4071,7 +4071,7 @@
    "border": 17.5,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4092,7 +4092,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -4114,7 +4114,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4134,7 +4134,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4156,7 +4156,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -4178,7 +4178,7 @@
    "border": 16.4,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4198,7 +4198,7 @@
    "border": 17.6,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": 350.1,
    "hitUncertain": false
   },
@@ -4219,7 +4219,7 @@
    "border": 16.6,
    "borderSource": "計算",
    "borderBasis": "出玉は公表範囲の中央値・1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": 349.9,
    "hitUncertain": false
   },
@@ -4241,7 +4241,7 @@
    "border": 31.5,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": 348.5,
    "hitUncertain": false
   },
@@ -4265,7 +4265,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4287,7 +4287,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4308,7 +4308,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -4330,7 +4330,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4352,7 +4352,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4373,7 +4373,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4394,7 +4394,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -4415,7 +4415,7 @@
    "border": 29.9,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4437,7 +4437,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4458,7 +4458,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4480,7 +4480,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4501,7 +4501,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4522,7 +4522,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -4542,7 +4542,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4560,7 +4560,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4578,7 +4578,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4599,7 +4599,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4621,7 +4621,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4642,7 +4642,7 @@
    "border": 17.1,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": 200.0,
    "hitUncertain": false
   },
@@ -4664,7 +4664,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4686,7 +4686,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4707,7 +4707,7 @@
    "border": 16.6,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4727,7 +4727,7 @@
    "border": 17.2,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4748,7 +4748,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4770,7 +4770,7 @@
    "border": 31.4,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": 233.0,
    "hitUncertain": false
   },
@@ -4792,7 +4792,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4814,7 +4814,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4834,7 +4834,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4856,7 +4856,7 @@
    "border": 30.8,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4878,7 +4878,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4899,7 +4899,7 @@
    "border": 17.1,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": 200.0,
    "hitUncertain": false
   },
@@ -4921,7 +4921,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4943,7 +4943,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4964,7 +4964,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -4984,7 +4984,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5006,7 +5006,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5027,7 +5027,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5050,7 +5050,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5071,7 +5071,7 @@
    "border": 17.7,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5093,7 +5093,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5115,7 +5115,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5136,7 +5136,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5158,7 +5158,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5179,7 +5179,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -5200,7 +5200,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5222,7 +5222,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5242,7 +5242,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -5263,7 +5263,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5284,7 +5284,7 @@
    "border": 18.8,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5306,7 +5306,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5328,7 +5328,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -5349,7 +5349,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5370,7 +5370,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -5388,7 +5388,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5409,7 +5409,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5430,7 +5430,7 @@
    "border": 17.8,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": 159.0,
    "hitUncertain": false
   },
@@ -5450,7 +5450,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -5472,7 +5472,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5493,7 +5493,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5515,7 +5515,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5536,7 +5536,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5557,7 +5557,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5579,7 +5579,7 @@
    "border": 17.6,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5601,7 +5601,7 @@
    "border": 17.6,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5622,7 +5622,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5642,7 +5642,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5664,7 +5664,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5685,7 +5685,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -5706,7 +5706,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5726,7 +5726,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5747,7 +5747,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5768,7 +5768,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -5789,7 +5789,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5811,7 +5811,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5832,7 +5832,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5854,7 +5854,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -5875,7 +5875,7 @@
    "border": 17.0,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5896,7 +5896,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -5916,7 +5916,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5938,7 +5938,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -5958,7 +5958,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -5979,7 +5979,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -5999,7 +5999,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6021,7 +6021,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6042,7 +6042,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6064,7 +6064,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -6085,7 +6085,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6105,7 +6105,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6126,7 +6126,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6144,7 +6144,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -6165,7 +6165,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -6185,7 +6185,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6203,7 +6203,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6224,7 +6224,7 @@
    "border": 16.9,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6246,7 +6246,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6267,7 +6267,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6289,7 +6289,7 @@
    "border": 17.2,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6310,7 +6310,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -6330,7 +6330,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -6350,7 +6350,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -6371,7 +6371,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6392,7 +6392,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -6412,7 +6412,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -6434,7 +6434,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6455,7 +6455,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6475,7 +6475,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6495,7 +6495,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -6516,7 +6516,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6537,7 +6537,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6557,7 +6557,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6575,7 +6575,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6593,7 +6593,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6615,7 +6615,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -6635,7 +6635,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6653,7 +6653,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6676,7 +6676,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6697,7 +6697,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6717,7 +6717,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -6738,7 +6738,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6758,7 +6758,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6778,7 +6778,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6796,10 +6796,10 @@
     200
    ],
    "supportSpinsNote": "100or200回転or次回まで",
-   "border": 18.9,
+   "border": 17.9,
    "borderSource": "計算",
-   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": 17.9,
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイム込み（天井まで打つ前提）",
+   "borderWithoutYutime": 18.9,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6819,7 +6819,7 @@
    "border": 17.2,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6841,7 +6841,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6862,7 +6862,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6883,7 +6883,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6901,7 +6901,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6919,7 +6919,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6939,7 +6939,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -6961,7 +6961,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -6983,7 +6983,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7003,7 +7003,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7024,7 +7024,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7044,7 +7044,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7065,7 +7065,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -7086,7 +7086,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7104,7 +7104,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -7122,7 +7122,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7143,7 +7143,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7163,7 +7163,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -7184,7 +7184,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7202,7 +7202,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7222,7 +7222,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7243,7 +7243,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -7263,7 +7263,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7283,7 +7283,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -7304,7 +7304,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7325,7 +7325,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7345,7 +7345,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7367,7 +7367,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7387,7 +7387,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -7407,7 +7407,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -7427,7 +7427,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7448,7 +7448,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -7469,7 +7469,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7491,7 +7491,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7511,7 +7511,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7529,7 +7529,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7550,7 +7550,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -7570,7 +7570,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -7591,7 +7591,7 @@
    "border": 17.4,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7611,7 +7611,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7629,7 +7629,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -7650,7 +7650,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7672,7 +7672,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -7693,7 +7693,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -7713,7 +7713,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -7733,7 +7733,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7754,7 +7754,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7775,7 +7775,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7796,7 +7796,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7817,7 +7817,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7837,7 +7837,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7857,7 +7857,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7878,7 +7878,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7896,7 +7896,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -7914,7 +7914,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7935,7 +7935,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7955,7 +7955,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7977,7 +7977,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -7997,7 +7997,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8019,7 +8019,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8041,7 +8041,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8062,7 +8062,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8083,7 +8083,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -8106,7 +8106,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8127,7 +8127,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8148,7 +8148,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8169,7 +8169,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8191,7 +8191,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -8212,7 +8212,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8232,7 +8232,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8254,7 +8254,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8276,7 +8276,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -8294,7 +8294,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8314,7 +8314,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8334,7 +8334,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8355,7 +8355,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -8373,7 +8373,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8394,7 +8394,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8415,7 +8415,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8435,7 +8435,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8455,7 +8455,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8477,7 +8477,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -8498,7 +8498,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8518,7 +8518,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8540,7 +8540,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8561,7 +8561,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8581,7 +8581,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8601,7 +8601,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8622,7 +8622,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -8644,7 +8644,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8664,7 +8664,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8686,7 +8686,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -8704,7 +8704,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8725,7 +8725,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -8746,7 +8746,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8770,7 +8770,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8792,7 +8792,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8813,7 +8813,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8833,7 +8833,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8853,7 +8853,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8874,7 +8874,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8895,7 +8895,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8917,7 +8917,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8938,7 +8938,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8956,7 +8956,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8978,7 +8978,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -8996,7 +8996,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9016,7 +9016,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9036,7 +9036,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9056,7 +9056,7 @@
    "border": 16.5,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9077,7 +9077,7 @@
    "border": 17.5,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9098,7 +9098,7 @@
    "border": 17.6,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9116,7 +9116,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9137,7 +9137,7 @@
    "border": 17.3,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9157,7 +9157,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9175,7 +9175,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9196,7 +9196,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9216,7 +9216,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -9236,7 +9236,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9256,7 +9256,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9276,7 +9276,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9297,7 +9297,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9319,7 +9319,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9337,7 +9337,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -9358,7 +9358,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9378,7 +9378,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9398,7 +9398,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9419,7 +9419,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9439,7 +9439,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9459,7 +9459,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9480,7 +9480,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -9500,7 +9500,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9521,7 +9521,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9541,7 +9541,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9562,7 +9562,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9584,7 +9584,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9605,7 +9605,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -9626,7 +9626,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -9648,7 +9648,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9668,7 +9668,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9689,7 +9689,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9710,7 +9710,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -9732,7 +9732,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -9752,7 +9752,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9774,7 +9774,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -9794,7 +9794,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9815,7 +9815,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9835,7 +9835,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -9857,7 +9857,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9879,7 +9879,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9901,7 +9901,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -9922,7 +9922,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9943,7 +9943,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9961,7 +9961,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9979,7 +9979,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -9997,7 +9997,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10015,7 +10015,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10035,7 +10035,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10056,7 +10056,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10074,7 +10074,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -10092,7 +10092,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10113,7 +10113,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10134,7 +10134,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10155,7 +10155,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10176,7 +10176,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10195,10 +10195,10 @@
     120
    ],
    "supportSpinsNote": "25or50or120回転or379回転（遊タイム）",
-   "border": 19.3,
+   "border": 18.0,
    "borderSource": "計算",
-   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": 18.0,
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイム込み（天井まで打つ前提）",
+   "borderWithoutYutime": 19.3,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10216,7 +10216,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -10237,7 +10237,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10258,7 +10258,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -10279,7 +10279,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10301,7 +10301,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10319,7 +10319,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10340,7 +10340,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -10361,7 +10361,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10383,7 +10383,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10404,7 +10404,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10424,7 +10424,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -10448,7 +10448,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10468,7 +10468,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10489,7 +10489,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10510,7 +10510,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -10530,7 +10530,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10551,7 +10551,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10572,7 +10572,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -10594,7 +10594,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10612,7 +10612,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10633,7 +10633,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -10655,7 +10655,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -10677,7 +10677,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10698,7 +10698,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10716,7 +10716,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -10736,7 +10736,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10758,7 +10758,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10779,7 +10779,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -10800,7 +10800,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10820,7 +10820,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -10838,7 +10838,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10859,7 +10859,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10877,7 +10877,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -10899,7 +10899,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10919,7 +10919,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10942,7 +10942,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -10960,7 +10960,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -10982,7 +10982,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11003,7 +11003,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11021,7 +11021,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11039,7 +11039,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11059,7 +11059,7 @@
    "border": 17.1,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11081,7 +11081,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11102,7 +11102,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -11123,7 +11123,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11145,7 +11145,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -11165,7 +11165,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11185,7 +11185,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11205,7 +11205,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11225,7 +11225,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11243,7 +11243,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11264,7 +11264,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11282,7 +11282,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -11303,7 +11303,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11323,7 +11323,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11341,7 +11341,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11362,7 +11362,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -11383,7 +11383,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -11405,7 +11405,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11425,7 +11425,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11446,7 +11446,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -11467,7 +11467,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11485,7 +11485,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11503,7 +11503,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11525,7 +11525,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -11546,7 +11546,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11567,7 +11567,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11589,7 +11589,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11610,7 +11610,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11630,7 +11630,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11648,7 +11648,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11670,7 +11670,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11692,7 +11692,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11712,7 +11712,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11733,7 +11733,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -11753,7 +11753,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -11774,7 +11774,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11796,7 +11796,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11817,7 +11817,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -11835,7 +11835,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11856,7 +11856,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11876,7 +11876,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11894,7 +11894,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11912,7 +11912,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11934,7 +11934,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -11955,7 +11955,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11976,7 +11976,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -11996,7 +11996,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -12014,7 +12014,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -12036,7 +12036,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -12057,7 +12057,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -12079,7 +12079,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -12100,7 +12100,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -12122,7 +12122,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -12140,7 +12140,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -12158,7 +12158,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -12179,7 +12179,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -12199,7 +12199,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -12221,7 +12221,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -12241,7 +12241,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -12262,7 +12262,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -12282,7 +12282,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -12304,7 +12304,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -12326,7 +12326,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -12348,7 +12348,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -12366,7 +12366,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -12386,7 +12386,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -12408,7 +12408,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -12429,7 +12429,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -12447,7 +12447,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -12468,7 +12468,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -12489,7 +12489,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -12510,7 +12510,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -12530,7 +12530,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -12548,7 +12548,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -12570,7 +12570,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -12591,7 +12591,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -12609,7 +12609,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -12630,7 +12630,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -12651,7 +12651,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -12673,7 +12673,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -12695,7 +12695,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -12717,7 +12717,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -12739,7 +12739,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -12764,7 +12764,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -12784,7 +12784,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -12807,7 +12807,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -12828,7 +12828,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -12849,7 +12849,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -12869,7 +12869,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -12890,7 +12890,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -12908,7 +12908,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -12928,7 +12928,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -12949,7 +12949,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -12971,7 +12971,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -12992,7 +12992,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -13013,7 +13013,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13033,7 +13033,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -13055,7 +13055,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -13075,7 +13075,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13096,7 +13096,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -13117,7 +13117,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13137,7 +13137,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13155,7 +13155,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13177,7 +13177,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -13195,7 +13195,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13215,7 +13215,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -13236,7 +13236,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13257,7 +13257,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13279,7 +13279,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13299,7 +13299,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13317,7 +13317,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13337,7 +13337,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13358,7 +13358,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13379,7 +13379,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13401,7 +13401,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -13419,7 +13419,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13441,7 +13441,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -13459,7 +13459,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -13482,7 +13482,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13503,7 +13503,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13523,7 +13523,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -13543,7 +13543,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -13564,7 +13564,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13585,7 +13585,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13607,7 +13607,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13627,7 +13627,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13647,7 +13647,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13668,7 +13668,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13688,7 +13688,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -13709,7 +13709,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13730,7 +13730,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13751,7 +13751,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13772,7 +13772,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13793,7 +13793,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13815,7 +13815,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13837,7 +13837,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13859,7 +13859,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13881,7 +13881,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13902,7 +13902,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13922,7 +13922,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13943,7 +13943,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13963,7 +13963,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -13981,7 +13981,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14004,7 +14004,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14024,7 +14024,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -14046,7 +14046,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -14068,7 +14068,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -14090,7 +14090,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -14112,7 +14112,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14133,7 +14133,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14155,7 +14155,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14176,7 +14176,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14197,7 +14197,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14217,7 +14217,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14237,7 +14237,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14258,7 +14258,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14276,7 +14276,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14298,7 +14298,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -14319,7 +14319,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14337,7 +14337,7 @@
    "border": 16.8,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14358,7 +14358,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14381,7 +14381,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14402,7 +14402,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -14423,7 +14423,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14445,7 +14445,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14466,7 +14466,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14486,7 +14486,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14507,7 +14507,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -14528,7 +14528,7 @@
    "border": 17.4,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14549,7 +14549,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14571,7 +14571,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -14592,7 +14592,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -14613,7 +14613,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -14634,7 +14634,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14654,7 +14654,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14678,7 +14678,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14698,7 +14698,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14718,7 +14718,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14740,7 +14740,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14762,7 +14762,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -14784,7 +14784,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -14805,7 +14805,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -14826,7 +14826,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14847,7 +14847,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -14869,7 +14869,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -14889,7 +14889,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14910,7 +14910,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -14932,7 +14932,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -14957,7 +14957,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -14978,7 +14978,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -15000,7 +15000,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -15022,7 +15022,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -15045,7 +15045,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -15065,7 +15065,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -15086,7 +15086,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -15106,7 +15106,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -15126,7 +15126,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -15148,7 +15148,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -15171,7 +15171,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -15192,7 +15192,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -15216,7 +15216,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -15239,7 +15239,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -15261,7 +15261,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -15281,7 +15281,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -15303,7 +15303,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -15324,7 +15324,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -15346,7 +15346,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -15367,7 +15367,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -15389,7 +15389,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -15407,7 +15407,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -15427,7 +15427,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -15448,7 +15448,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -15469,7 +15469,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -15491,7 +15491,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -15509,7 +15509,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -15531,7 +15531,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -15549,7 +15549,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -15570,7 +15570,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -15591,7 +15591,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -15609,7 +15609,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -15630,7 +15630,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -15648,7 +15648,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -15670,7 +15670,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -15688,7 +15688,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -15708,7 +15708,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -15730,7 +15730,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -15751,7 +15751,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -15773,7 +15773,7 @@
    "border": 17.7,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -15794,7 +15794,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -15812,7 +15812,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -15832,7 +15832,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -15853,7 +15853,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -15876,7 +15876,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -15897,7 +15897,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -15918,7 +15918,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -15940,7 +15940,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -15961,7 +15961,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -15983,7 +15983,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16005,7 +16005,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16026,7 +16026,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16047,7 +16047,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16067,7 +16067,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -16085,7 +16085,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16106,7 +16106,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -16124,7 +16124,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -16145,7 +16145,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16166,7 +16166,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16187,7 +16187,7 @@
    "border": 18.3,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -16208,7 +16208,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -16229,7 +16229,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -16250,7 +16250,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -16271,7 +16271,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16293,7 +16293,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16311,7 +16311,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -16332,7 +16332,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16352,7 +16352,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -16373,7 +16373,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16394,7 +16394,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16416,7 +16416,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16437,7 +16437,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16457,7 +16457,7 @@
    "border": 17.8,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -16479,7 +16479,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -16499,7 +16499,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16520,7 +16520,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16542,7 +16542,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16562,7 +16562,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -16583,7 +16583,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -16605,7 +16605,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16625,7 +16625,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16651,7 +16651,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16673,7 +16673,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -16694,7 +16694,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -16716,7 +16716,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -16737,7 +16737,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -16758,7 +16758,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16780,7 +16780,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16805,7 +16805,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16830,7 +16830,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16850,7 +16850,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16873,7 +16873,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16893,7 +16893,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -16913,7 +16913,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16933,7 +16933,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16954,7 +16954,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -16975,7 +16975,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -16996,7 +16996,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -17016,7 +17016,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -17036,7 +17036,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -17057,7 +17057,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -17077,7 +17077,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17097,7 +17097,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -17118,7 +17118,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17136,7 +17136,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17158,7 +17158,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17178,7 +17178,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -17198,7 +17198,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -17220,7 +17220,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -17241,7 +17241,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -17262,7 +17262,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -17283,7 +17283,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17301,7 +17301,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17321,7 +17321,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17341,7 +17341,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -17361,7 +17361,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17384,7 +17384,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17405,7 +17405,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17423,7 +17423,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17445,7 +17445,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17466,7 +17466,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -17487,7 +17487,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17508,7 +17508,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -17527,10 +17527,10 @@
     100
    ],
    "supportSpinsNote": "25or50or100回転or379回転（遊タイム）",
-   "border": 19.4,
+   "border": 18.1,
    "borderSource": "計算",
-   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": 18.1,
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイム込み（天井まで打つ前提）",
+   "borderWithoutYutime": 19.4,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17551,7 +17551,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17572,7 +17572,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -17594,7 +17594,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -17615,7 +17615,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17637,7 +17637,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17658,7 +17658,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17680,7 +17680,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17703,7 +17703,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17721,7 +17721,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -17741,7 +17741,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17762,7 +17762,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -17783,7 +17783,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17805,7 +17805,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17826,7 +17826,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17846,7 +17846,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17868,7 +17868,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -17889,7 +17889,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   },
@@ -17911,7 +17911,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17932,7 +17932,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17953,7 +17953,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17975,7 +17975,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -17993,10 +17993,10 @@
     120
    ],
    "supportSpinsNote": "100or120回転or350回転（遊タイム）or次回まで",
-   "border": 19.6,
+   "border": 18.7,
    "borderSource": "計算",
-   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
-   "borderWithYutime": 18.7,
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイム込み（天井まで打つ前提）",
+   "borderWithoutYutime": 19.6,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -18017,7 +18017,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
   },
@@ -18038,7 +18038,7 @@
    "border": null,
    "borderSource": null,
    "borderBasis": null,
-   "borderWithYutime": null,
+   "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": true
   }
