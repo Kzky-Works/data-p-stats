@@ -14823,10 +14823,10 @@
     150
    ],
    "supportSpinsNote": "20or150回転or379回転（遊タイム）",
-   "border": 15.8,
+   "border": 17.4,
    "borderSource": "計算",
    "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイム込み（天井まで打つ前提）",
-   "borderWithoutYutime": 18.4,
+   "borderWithoutYutime": 20.3,
    "hitDenominator": null,
    "hitUncertain": false
   },
