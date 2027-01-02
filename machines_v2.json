@@ -12,9 +12,9 @@
    "supportSpins": null,
    "supportSpinsOptions": [],
    "supportSpinsNote": "-",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 16.9,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -34,9 +34,9 @@
     100
    ],
    "supportSpinsNote": "0or2or100回転",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 17.9,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -55,11 +55,11 @@
     12
    ],
    "supportSpinsNote": "0or12回転",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 29.0,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
    "borderWithoutYutime": null,
-   "hitDenominator": null,
+   "hitDenominator": 349.9,
    "hitUncertain": false
   },
   {
@@ -77,9 +77,9 @@
     190
    ],
    "supportSpinsNote": "30or130or190回転",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 16.9,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -98,9 +98,9 @@
     13
    ],
    "supportSpinsNote": "0or13回転",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 16.8,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留なし・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -182,9 +182,9 @@
     150
    ],
    "supportSpinsNote": "100or150回転",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 19.7,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留なし・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -203,9 +203,9 @@
     150
    ],
    "supportSpinsNote": "100or150回転",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 17.4,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留なし・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -225,9 +225,9 @@
     140
    ],
    "supportSpinsNote": "0or100or140回転",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 27.9,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留なし・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -286,9 +286,9 @@
     100
    ],
    "supportSpinsNote": "36or100回転",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 17.5,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -304,9 +304,9 @@
    "supportSpins": null,
    "supportSpinsOptions": [],
    "supportSpinsNote": "なしor実質次回まで",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 17.1,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -433,12 +433,12 @@
     77
    ],
    "supportSpinsNote": "50or77or10000回転or実質次回まで（遊タイム）",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
-   "borderWithoutYutime": null,
+   "border": 19.3,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイム込み（天井まで打つ前提）",
+   "borderWithoutYutime": 21.8,
    "hitDenominator": null,
-   "hitUncertain": true
+   "hitUncertain": false
   },
   {
    "machineId": "05110",
@@ -454,9 +454,9 @@
     77
    ],
    "supportSpinsNote": "0or77回転（普通図柄停止回数）",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 19.1,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留なし・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -1390,9 +1390,9 @@
     108
    ],
    "supportSpinsNote": "50or108or3000回転",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 18.0,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -2156,9 +2156,9 @@
     170
    ],
    "supportSpinsNote": "0or70or170or10000回転",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 19.8,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -2425,12 +2425,12 @@
     40
    ],
    "supportSpinsNote": "40回転or10000回転（遊タイム）",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
-   "borderWithoutYutime": null,
+   "border": 17.4,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイム込み（天井まで打つ前提）",
+   "borderWithoutYutime": 18.8,
    "hitDenominator": null,
-   "hitUncertain": true
+   "hitUncertain": false
   },
   {
    "machineId": "04959",
@@ -6347,12 +6347,12 @@
     40
    ],
    "supportSpinsNote": "40回転or9999回転（遊タイム）",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
-   "borderWithoutYutime": null,
+   "border": 18.8,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留なし・遊タイム込み（天井まで打つ前提）",
+   "borderWithoutYutime": 22.3,
    "hitDenominator": null,
-   "hitUncertain": true
+   "hitUncertain": false
   },
   {
    "machineId": "04679",
@@ -6534,9 +6534,9 @@
     145
    ],
    "supportSpinsNote": "40or145回転",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 18.1,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -6650,9 +6650,9 @@
    "supportSpins": null,
    "supportSpinsOptions": [],
    "supportSpinsNote": "-",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 17.2,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留なし・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -6694,9 +6694,9 @@
     148
    ],
    "supportSpinsNote": "0or148回転",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 17.7,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -6735,9 +6735,9 @@
     60
    ],
    "supportSpinsNote": "23or60or10000回転",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 17.9,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -6838,9 +6838,9 @@
     84
    ],
    "supportSpinsNote": "0or50or84回転",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 18.3,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -6898,9 +6898,9 @@
    "supportSpins": null,
    "supportSpinsOptions": [],
    "supportSpinsNote": "-",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 17.4,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留なし・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -6936,9 +6936,9 @@
     100
    ],
    "supportSpinsNote": "なしor100回転",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 18.3,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留なし・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -7021,9 +7021,9 @@
     130
    ],
    "supportSpinsNote": "100or130回転",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 16.8,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留なし・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -7062,12 +7062,12 @@
     117
    ],
    "supportSpinsNote": "50or117回転or379回転（遊タイム）",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
-   "borderWithoutYutime": null,
+   "border": 15.5,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイム込み（天井まで打つ前提）",
+   "borderWithoutYutime": 18.6,
    "hitDenominator": null,
-   "hitUncertain": true
+   "hitUncertain": false
   },
   {
    "machineId": "04626",
@@ -7083,9 +7083,9 @@
     125
    ],
    "supportSpinsNote": "70or125回転",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 18.3,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -7119,9 +7119,9 @@
    "supportSpins": null,
    "supportSpinsOptions": [],
    "supportSpinsNote": "なしor実質次回（大当りor転落）まで",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 19.6,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -7240,12 +7240,12 @@
     84
    ],
    "supportSpinsNote": "30or84or10000回転",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 17.8,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
-   "hitUncertain": true
+   "hitUncertain": false
   },
   {
    "machineId": "04608",
@@ -7567,12 +7567,12 @@
     80
    ],
    "supportSpinsNote": "80回転（普通図柄の停止回数）",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 15.7,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
    "borderWithoutYutime": null,
-   "hitDenominator": null,
-   "hitUncertain": true
+   "hitDenominator": 198.0,
+   "hitUncertain": false
   },
   {
    "machineId": "04576",
@@ -7710,12 +7710,12 @@
     0
    ],
    "supportSpinsNote": "0or実質次回（大当りor転落）まで",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 16.9,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
    "borderWithoutYutime": null,
-   "hitDenominator": null,
-   "hitUncertain": true
+   "hitDenominator": 201.6,
+   "hitUncertain": false
   },
   {
    "machineId": "04564",
@@ -7730,9 +7730,9 @@
     0
    ],
    "supportSpinsNote": "0or実質次回（大当りor転落）まで",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 17.2,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -7875,9 +7875,9 @@
     34
    ],
    "supportSpinsNote": "0or34回転",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 17.8,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -7932,9 +7932,9 @@
     140
    ],
    "supportSpinsNote": "50or140回転",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 17.9,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留なし・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -8080,12 +8080,12 @@
     70
    ],
    "supportSpinsNote": "0or70or10000回転",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
-   "borderWithoutYutime": null,
+   "border": 22.0,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留なし・遊タイム込み（天井まで打つ前提）",
+   "borderWithoutYutime": 55.1,
    "hitDenominator": null,
-   "hitUncertain": true
+   "hitUncertain": false
   },
   {
    "machineId": "04532",
@@ -8273,12 +8273,12 @@
     224
    ],
    "supportSpinsNote": "40or100or224回転or316回転（遊タイム）",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
-   "borderWithoutYutime": null,
+   "border": 16.8,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留4個込み・遊タイム込み（天井まで打つ前提）",
+   "borderWithoutYutime": 26.0,
    "hitDenominator": null,
-   "hitUncertain": true
+   "hitUncertain": false
   },
   {
    "machineId": "04520",
@@ -8291,9 +8291,9 @@
    "supportSpins": null,
    "supportSpinsOptions": [],
    "supportSpinsNote": "-",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 19.2,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留なし・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -8391,9 +8391,9 @@
     50
    ],
    "supportSpinsNote": "25or50or10000回転",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 17.6,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留なし・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -8412,9 +8412,9 @@
     127
    ],
    "supportSpinsNote": "0or127回転",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 18.7,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留なし・遊タイムなし",
    "borderWithoutYutime": null,
    "hitDenominator": null,
    "hitUncertain": false
@@ -8474,12 +8474,12 @@
     148
    ],
    "supportSpinsNote": "100or120or148回転（普通図柄の停止回数）",
-   "border": null,
-   "borderSource": null,
-   "borderBasis": null,
+   "border": 18.2,
+   "borderSource": "計算",
+   "borderBasis": "1R140玉相当（差し引き）・電サポ中の出玉5%減・残り保留なし・遊タイムなし",
    "borderWithoutYutime": null,
-   "hitDenominator": null,
-   "hitUncertain": true
+   "hitDenominator": 197.9,
+   "hitUncertain": false
   },
   {
    "machineId": "04503",
